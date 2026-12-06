@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Data
+data/uploads/*
+data/processed/*
+data/indexes/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/indexes/.gitkeep
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.next/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
